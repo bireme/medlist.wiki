@@ -1,4 +1,7 @@
-## Templates and styles
+## Look and feel
+
+* templates, styles, icons
+* how to share these artifacts
 
 ## Navigation
 
@@ -22,6 +25,6 @@
 
 ## Search
 
-## APIs
-
+* APIs
 * what are the questions to be answered?
+
