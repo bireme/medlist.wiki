@@ -8,6 +8,11 @@
   * resources area
   * list search contexts
 
+## Permissions/Authorization
+
+* determine public content
+* determine levels of access
+
 ## Authentication
 
 * Virtual Campus
