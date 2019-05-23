@@ -1,6 +1,6 @@
 Los pasos abajo para la instalación del MEDLIST fueron probados bajo servidor Linux con Ubuntu 18.04 LTS.
 
-### 1. Instalación de los paquetes necesarios como root del servidor (python2.7 y apache2)
+### 1. Instalación de los paquetes necesarios como root del servidor (python3.6 y apache2)
 ```
 # apt-get install build-essential python3-dev libmysqlclient-dev
 
