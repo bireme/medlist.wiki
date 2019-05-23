@@ -82,13 +82,13 @@ application = get_wsgi_application()
     </Directory>
 </VirtualHost>
 ```
-### 5. Configuración del FI-ADMIN
+### 5. Configuración del MEDLIST
 
-La configuración del FI-ADMIN (base de datos, etc) están ubicados en el archivo **settings_local.py**
+La configuración del MEDLIST (base de datos, etc) están ubicados en el archivo **settings_local.py**
 
 a. Crear archivo de configuración del sistema
 ```    
-user@server:/home/fi-admin$ cd git/bireme/fi-admin/
-user@server:/home/fi-admin/git/bireme/fi-admin$ cp settings_local.py-SAMPLE settings_local.py
+user@server:/home/medlist$ cd git/app/medlist/
+user@server:/home/medlist/git/app/medlist$ cp settings_local.py.SAMPLE settings_local.py
 ```
 b. Configurar datos de acceso para la base de datos MySQL y otros ajustes necesarios.
