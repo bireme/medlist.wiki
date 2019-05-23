@@ -3,7 +3,7 @@ Los pasos abajo para la instalación del MEDLIST fueron probados bajo servidor L
 ### 1. Instalación de los paquetes necesarios como root del servidor (python2.7 y apache2)
 ```
 # apt-get install build-essential python3-dev libmysqlclient-dev
-# apt-get install python3-virtualenv
+
 ```
 ### 2. Creación del ambiente de ejecución del sistema (usuario normal del sistema)
 
@@ -13,11 +13,11 @@ user@server:/home$ mkdir medlist
 ```
 b. Hacer clone del repositorio de codigos MEDLIST del servicio GitHub:
 ```
-user@server:/home/fi-admin$ git clone https://github.com/bireme/medlist.git  git
+user@server:/home/medlist$ git clone https://github.com/bireme/medlist.git  git
 ```
 c. Instalación de los paquetes necesarios del MEDLIST bajo virtualenv
 ```
-user@server:/home/medlist$ virtualenv env
+user@server:/home/medlist$ python3 -m venv env
 user@server:/home/medlist$ source env/bin/activate
 user@server:/home/medlist$ pip install --upgrade pip setuptools
 user@server:/home/medlist$ pip install -r git/requirements.txt
