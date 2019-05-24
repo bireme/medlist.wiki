@@ -22,7 +22,7 @@ user@server:/home/medlist$ python3 -m venv env
 user@server:/home/medlist$ source env/bin/activate
 user@server:/home/medlist$ pip install --upgrade pip setuptools
 user@server:/home/medlist$ pip install -r git/requirements.txt
-user@server:/home/medlistn$ pip install mysqlclient
+user@server:/home/medlist$ pip install mysqlclient
 ```
 e. Creación de enlaces simbólicos
 ```
