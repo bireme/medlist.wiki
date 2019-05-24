@@ -2,7 +2,8 @@ Los pasos abajo para la instalación del MEDLIST fueron probados bajo servidor L
 
 ### 1. Instalación de los paquetes necesarios como root del servidor (python3.6 y apache2)
 ```
-# apt-get install build-essential python3-dev libmysqlclient-dev
+# apt install apache2 libapache2-mod-wsgi-py3
+# apt install build-essential python3-dev libmysqlclient-dev
 
 ```
 ### 2. Creación del ambiente de ejecución del sistema (usuario normal del sistema)
@@ -57,14 +58,14 @@ application = get_wsgi_application()
 ### 4. Configuración del VirtualHost APACHE2
 ```
 <VirtualHost *:80>
-    ServerName fi-admin.bvsalud.org
+    ServerName medlistapp.bvsalud.org
 
-    Alias /robots.txt /home/fi-admin/bireme/static/robots.txt
-    Alias /favicon.ico /home/fi-admin/bireme/static/favicon.ico
-    Alias /static/ /home/fi-admin/bireme/static/
-    Alias /media/ /home/fi-admin/bireme/media/
+    Alias /robots.txt /home/medlist/app/static/robots.txt
+    Alias /favicon.ico /home/medlist/app/static/favicon.ico
+    Alias /static/ /home/medlist/app/static/
+    Alias /media/ /home/medlist/app/media/
 
-   <Directory /home/fi-admin/bireme/static>
+   <Directory /home/medlist/medlistapp/app/static>
         AllowOverride All
         Options Indexes FollowSymLinks MultiViews
         Require all granted
@@ -72,11 +73,11 @@ application = get_wsgi_application()
 
     WSGIApplicationGroup %{GLOBAL}
     WSGIPassAuthorization On
-    WSGIDaemonProcess fi-admin user=www-data group=www-data processes=10 threads=50 python-path=/home/fi-admin/env/lib/python2.7/site-packages
-    WSGIScriptAlias / /home/fi-admin/application.wsgi
+    WSGIDaemonProcess medlist user=www-data group=www-data processes=1 threads=10 python-home=/home/medlist/env python-path=/home/medlist/app
+    WSGIScriptAlias / /home/medlist/application.wsgi
 
-    <Directory /home/fi-admin/>
-        WSGIProcessGroup fi-admin
+    <Directory /home/apps/medlist/>
+        WSGIProcessGroup medlist
         Require all granted
         AllowOverride All
     </Directory>
