@@ -3,7 +3,7 @@ Los pasos abajo para la instalación del MEDLIST fueron probados bajo servidor L
 ### 1. Instalación de los paquetes necesarios como root del servidor (python3.6 y apache2)
 ```
 # apt install apache2 libapache2-mod-wsgi-py3
-# apt install build-essential python3-dev libmysqlclient-dev
+# apt install build-essential python3-dev python3-venv libmysqlclient-dev
 
 ```
 ### 2. Creación del ambiente de ejecución del sistema (usuario normal del sistema)
@@ -31,6 +31,7 @@ user@server:/home/medlist$ cd git/app
 user@server:/home/medlist/git/app$ cd static
 user@server:/home/medlist/git/app/static$ ln -s /home/medlist/env/lib/python3.6/site-packages/bootstrap_admin/static/bootstrap_admin bootstrap_admin
 
+user@server:/home/medlist/git/app/static$ cd ..
 user@server:/home/medlist/git/app$ mkdir admin
 user@server:/home/medlist/git/app$ cd admin
 
